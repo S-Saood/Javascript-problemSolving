@@ -1856,3 +1856,424 @@
 
 
 // Ultra Advanced Practice
+
+// left, Later have to do
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// Scenario-Based Questions
+
+
+// You have an array of users. Return only active users.
+
+
+// const users = [
+//   { id: 1, name: "Saood", active: true },
+//   { id: 2, name: "Ali", active: false },
+//   { id: 3, name: "Ahmed", active: true },
+//   { id: 4, name: "Usman", active: false }
+// ];
+
+
+// const active = users.filter((user)=>{
+//   return user.active == true
+// })
+
+// console.log(active)
+
+
+
+
+// Calculate total revenue from orders array.
+
+// const orders = [
+//   { id: 1, amount: 500 },
+//   { id: 2, amount: 1200 },
+//   { id: 3, amount: 800 },
+//   { id: 4, amount: 1500 }
+// ];
+
+
+// const total = orders.reduce((acc, curr)=>{
+//   return acc + curr.amount
+// }, 0)
+
+// console.log(total)
+
+
+
+
+
+// Find second largest number in array.
+
+// let arr= [1, 2, 3, 4, 5, 6, 7]
+
+// let max = Math.max(1, 2)
+// let secondMax = Math.min(1, 2)
+
+// for(let i = 0; i < arr.length; i++){
+//   if(arr[i] > max){
+//     secondMax = max
+//     max = arr[i]
+//   } else if(arr[i] > secondMax && arr[i] < max){
+//     secondMax = arr[i]
+//   }
+// }
+
+// console.log(secondMax)
+// console.log(max)
+
+
+
+
+
+
+//## Logic Building Questions
+
+
+// Rotate array by k positions.
+
+// let arr = [1,2, 3, 4, 5, 6, 7]
+// let k = 1
+
+// for(let j = 0; j < k; j++){
+//   let first = arr[0]
+// for(let i = 0; i < arr.length -1; i++){
+//   arr[i] = arr[i + 1]
+// }
+// arr[arr.length-1] = first
+// }
+
+// console.log(arr)
+
+
+
+
+
+
+
+// Find duplicate elements.
+
+// let arr = [1, 2, 3, 4, 5, 2, 4]
+// let newArr = []
+
+
+// for(let i = 0; i < arr.length; i++){
+//   if(!newArr.includes(arr[i])){
+//     newArr.push(arr[i])
+//   }
+// }
+// console.log(newArr)
+
+
+
+
+
+
+
+
+
+// Merge two sorted arrays.
+
+// let arr = [1, 2, 3]
+// let arr2 = [4, 5, 6]
+
+// console.log(...arr, ...arr2)
+
+
+
+
+
+
+// Convert array into object.
+
+// let arr = [1, 2, 3]
+
+// let obj = Object.assign({}, arr)
+// console.log(obj)
+
+
+
+
+
+
+
+
+
+// Convert object into array.
+
+// let obj = {
+//   1 : 1, 
+//   2 : 2
+// }
+
+// let arr =  Object.keys(obj)
+// console.log(arr)
+
+
+
+
+
+
+
+// Capitalize first letter of every word.
+
+// let str = "This is a string"
+// let words = str.split(" ")
+// let result = ""
+
+// for(let i = 0; i < words.length; i++){
+//   let first = words[i].slice(0, 1).toUpperCase()
+//   let rest = first + words[i].slice(1, ).toLowerCase()
+//   result += rest + " "
+// }
+
+// console.log(result)
+
+
+
+
+
+
+// Remove falsy values from array.
+
+// let arr = [1, 0, "hello", false, "", 2, null, undefined, NaN, 5];
+// let newArr = []
+
+
+// for(let i = 0; i < arr.length; i++){
+//   if(arr[i]){
+//     newArr.push(arr[i])
+//   }
+// }
+// console.log(newArr)
+
+
+
+
+
+
+// Find longest word in sentence.
+
+// let str = "this is a string of javascript"
+// let words = str.split(" ")
+// let longestWord = words[0]
+
+// for(let i = 0; i < words.length; i++){
+//   if(longestWord.length < words[i].length){
+//     longestWord = words[i]
+//   }
+// }
+
+// console.log(longestWord)
+
+
+
+
+
+
+
+
+
+
+// ==================================
+// JavaScript Beginner Practice Questions (Phase -2 ) Sheet - 2
+// ==================================
+
+
+// let arr = [1, 4, 8, "hello", "battle", true, false, [5, "nested"]]
+
+// console.log(arr)
+// console.log(arr[arr.length-1])
+
+
+
+
+
+
+// 2. Indexing in Array
+
+// ### Hard
+
+// Swap the second and second-last element using indexing.
+
+// let arr = [1, 4, 7, 0, 8, 4, 2, 7]
+
+// let temp = arr[1]
+// arr[1] = arr[arr.length-2]
+// arr[arr.length-2] = temp
+
+// console.log(arr)
+
+
+
+
+
+
+
+// 3. Multi-Dimensional Arrays
+
+// ### Intermediate
+
+// Create a 2D array and print all first elements of inner arrays.
+
+// **Hint:** Double indexing
+
+
+// let arr = [
+//   [10, 20],
+//   [5, 80],
+//   [40, 100],
+// ]
+
+// console.log(arr[0][0])
+// console.log(arr[1][0])
+// console.log(arr[2][0])
+
+
+// for(let i = 0; i < arr.length; i++){
+//   console.log(arr[i][0])
+// }
+
+
+
+
+
+// Hard
+
+// Find the sum of all diagonal elements in a 3x3 matrix.
+
+// let arr = [
+//   [10, 20, 30],
+//   [40, 50, 60],
+//   [70, 80, 90]
+// ];
+
+// let sum = 0
+// for(let i = 0; i < arr.length; i++){
+//   sum = sum + arr[i][i]
+// }
+// console.log(sum)
+
+
+
+
+
+
+// 4. length
+
+// Create a function that checks whether array length is even or odd.
+
+// let arr = [1, 5, 8, 0, 5, 3, 7, 8]
+// function checkLength(arr) {
+//   for(let i = 0; i < arr.length; i++){
+//     if(arr.length % 2 == 0){
+//       console.log("Even length", arr.length)
+//     } else {
+//       console.log("Odd length", arr.length)
+//     }
+//   }
+// }
+
+// checkLength(arr)
+
+
+
+
+
+
+
+
+
+// 5. push()
+
+// Add 3 new elements at the end of array.
+
+// let arr = [1, 2, 3, 4, 5]
+// console.log(arr)
+
+// arr.push(6, 7, 8)
+
+// console.log(arr)
+
+
+
+
+
+
+// Add elements dynamically inside loop from another array.
+
+// let arr = [1, 2, 3, 4, 5]
+// let arr2 = [6, 7, 8, 9]
+
+// for(let i = 0; i < arr2.length; i++){
+//   arr.push(arr2[i])
+// }
+
+// console.log(arr)
+
+
+
+
+// 6. pop()
+
+
+// let arr = [1, 2, 3, 4, 5]
+// let remove = arr.pop()
+// console.log(remove)
+
+
+
+
+// Keep removing elements until array becomes empty.
+
+// let arr = [1, 2, 3, 4, 5]
+
+// while(arr.length > 0){
+//   arr.pop()
+//   console.log(arr)
+// }
+
+// console.log("Final array", arr)
+
+
+
+
+
+
+// 7. unshift()
+
+// Add one username at beginning of array.
+
+
+// let arr = [1, 2, 3,4, 5]
+// arr.unshift("khizra")
+
+// console.log(arr)
+
+
+
+
+// Insert multiple elements at beginning without replacing existing ones.
+
+
+// let arr = [1, 2, 3, 4, 5]
+
+// arr.unshift("khizra", "youman")
+// console.log(arr)
+
+
+
+
+8. shift()
