@@ -2277,10 +2277,8 @@
 
 // --------------------------------
 
-let obj = {
- name: "Rahul",
- hobbies: ["Coding", "Gaming", "Reading"]
-}
+const person1 = { name: "Anubhav" };
+const person2 = { name: "Rahul" };
 
 
-console.log(obj.name)
+console.log(person1.name)
