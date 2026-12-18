@@ -2277,9 +2277,10 @@
 
 // --------------------------------
 
-const user = {
-  name: "Anubhav"
-};
+let obj = {
+ name: "Rahul",
+ hobbies: ["Coding", "Gaming", "Reading"]
+}
 
 
-console.log(user.name)
+console.log(obj.name)
