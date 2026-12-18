@@ -2277,8 +2277,6 @@
 
 // --------------------------------
 
-const person1 = { name: "Anubhav" };
-const person2 = { name: "Rahul" };
-
-
-console.log(person1.name)
+let timer = setTimeout((a)=>{
+  console.log("hello")
+}, 1000)
