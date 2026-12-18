@@ -2277,12 +2277,9 @@
 
 // --------------------------------
 
+const user = {
+  name: "Anubhav"
+};
 
-// Q1. Create a function that returns the sum of two numbers.
 
-
-function makeSum(a, b) {
-  let sum = a + b
-}
-
-console.log(makeSum)
+console.log(user.name)
