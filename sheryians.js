@@ -2268,12 +2268,14 @@
 // Insert multiple elements at beginning without replacing existing ones.
 
 
-// let arr = [1, 2, 3, 4, 5]
+let arr = [1, 2, 3, 4, 5, 8, 9, 0]
 
-// arr.unshift("khizra", "youman")
-// console.log(arr)
-
-
+arr.unshift("khizra", "youman")
+console.log(arr)
 
 
-8. shift()
+
+// --------------------------------
+
+
+
