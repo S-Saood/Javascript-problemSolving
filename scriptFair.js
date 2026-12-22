@@ -6,20 +6,6 @@
 
 // 1. @Strings--------------------
 
-// 34.	Create a string and print its length.
-
-// let str = "strig"
-// console.log(str.length)
-
-
-
-
-// 35.	Convert a string into uppercase.
-
-// let str = "string"
-// console.log(str.toUpperCase())
-
-
 
 
 
