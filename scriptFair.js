@@ -1,0 +1,1156 @@
+//#------SHERYIANS JS PROBLEMS---------
+//==================================
+// ##list 1 - JavaScript Beginner Practice Questions (Phase -1)
+// ==================================
+
+
+// 1. @Strings--------------------
+
+// 34.	Create a string and print its length.
+
+// let str = "strig"
+// console.log(str.length)
+
+
+
+
+// 35.	Convert a string into uppercase.
+
+// let str = "string"
+// console.log(str.toUpperCase())
+
+
+
+
+
+// 36.	Convert a string into lowercase.
+
+// let str = "stRinG"
+// console.log(str.toLowerCase())
+
+
+
+
+
+// 37.	Check if a string includes the word "JavaScript".
+
+// let str = "this is a javascript"
+// console.log(str.includes("javascript"))
+
+
+
+
+
+
+
+
+// 38.	Extract the word "World" from "Hello World".
+
+// let str = "Hello world"
+// console.log(str.split(' ')[1])
+
+
+
+
+
+// 39.	Replace "apple" with "mango" in a sentence.
+
+// let str = "Apple"
+// str = "mango"
+// console.log(str)
+
+
+
+
+
+
+// 40.	Split "HTML,CSS,JS" into an array.
+
+// let str = "HTML, CSS, JS"
+// console.log(str.split(' '))
+
+
+
+
+
+
+// 41.	Remove extra spaces from a string.
+
+// let str = "this is a string"
+// console.log(str.trim())
+
+
+
+
+
+
+
+// 42.	Repeat the word "Hi" 5 times.
+
+// let str = "hi"
+// for(let i = 0; i < 5; i++){
+//   console.log(str)
+// }
+
+
+
+
+
+
+
+// 43.	Print the first character of a string.
+
+// let str = "string"
+// console.log(str[0])
+
+
+
+
+
+
+
+
+// 44.	Use template literals to print: "My name is Aman and I am 20 years old"
+
+
+// let name = "Aman"
+// let age = 20
+
+// console.log(`My name is ${name} and i am ${age} years old`)
+
+
+
+
+
+
+// 2. @Numbers & Math---------------
+
+
+// 45.	Round 4.7 using Math.round().
+
+// let num = 4.7
+// console.log(Math.round(num))
+
+
+
+
+// 46.	Find the square root of 81.
+
+// let num = 81
+// console.log(num * num)
+
+
+
+
+
+
+// 47.	Find the maximum number from 10, 20, 5, 99.
+
+// let arr = [10, 20, 5, 99]
+// let max = Math.max(...arr)
+// console.log(max)
+
+
+
+
+
+
+
+
+
+// 48.	Generate a random number between 1 and 10.
+
+// console.log(Math.floor(Math.random()*10))
+
+
+
+
+
+
+
+
+
+// 49.	Convert "99.99" into an integer.
+
+// let num = 99.99
+// console.log(Math.floor(num))
+
+// console.log(Math.ceil(num))
+
+
+
+
+// 50.	Check whether 25 is an integer or not.
+
+
+// let num = "25"
+
+// console.log(Number.isInteger(num) ? "integer" : "Not an integer")
+
+
+
+
+
+
+
+
+
+
+// 51.	Use toFixed(2) on 3.141592.
+
+// let num = 3.1448789
+
+// console.log(num.toFixed(2))
+
+
+
+
+
+
+
+
+
+// 3. @Conditionals---------------
+
+// 52.	Check whether a number is positive or negative.
+
+
+// let num = -10
+// console.log(num > 0 ? "Positive" : "Negative")
+
+
+
+
+
+
+// 53.	Check whether a number is even or odd.
+
+// let num = 10
+
+// console.log(num % 2 == 0 ? "Even" : "Odd")
+
+
+
+
+
+
+
+
+// 54.	Check whether a person is eligible to vote.
+
+// let age = 18
+
+// console.log(age >= 18 ? "Eligible" : "Not eligible")
+
+
+
+
+
+
+
+
+
+// 55.	Find the largest among two numbers.
+
+// let num = [10, 20]
+
+// console.log(Math.max(...num))
+
+
+
+
+
+
+
+
+// 56.	Find the largest among three numbers.
+
+// let num = [10, 20, 30, 40]
+
+// console.log(Math.max(...num))
+
+
+
+
+
+
+
+
+
+// 57.	Check whether a year is a leap year.
+
+
+// let year = 2020
+// if(year % 4 == 0 && year % 100 !== 0 || year % 400 === 0){
+//   console.log("Leap year", year)
+// } else {
+//   console.log("Not a leap year", year)
+// }
+
+
+
+
+
+
+
+
+
+
+
+// 58.	Check whether a number is divisible by both 3 and 5.
+
+// let num = 15
+
+// if(num % 3 == 0 && num % 5 === 0){
+//   console.log("Divisible by both", num)
+// } else {
+//   console.log("Not divisible by both")
+// }
+
+
+
+
+
+
+
+
+// 60.	Check whether a character is a vowel or consonant.
+
+// let chr = "e"
+
+// let vowels = "aeiou"
+
+// if(vowels.includes(chr)){
+//   console.log("Vowels", chr)
+// } else {
+//   console.log("Not a vowel", chr)
+// }
+
+
+
+
+
+
+
+
+// 63.	Check whether a username is "admin" and password is "1234".
+
+
+// let admin = "youman" 
+// let password = "test123"
+
+
+// if(admin === "youman" && password == "test123"){
+//   console.log("Authorized")
+// } else {
+//   console.log("Not authorized")
+// }
+
+
+
+
+
+// 4. @Mixed Practice Questions---
+
+
+
+
+// 71.	Create a mini biodata program 
+
+// function biodata(name, age, education) {
+//   console.log(`My name is ${name}, my age is ${age} and my education is ${education}`)
+// }
+
+// biodata("khizra", 20, "graducation")
+
+
+
+
+// 72.	Calculate the area of a rectangle.
+
+// let length = 10
+// let breadth = 40
+
+// console.log(length * breadth)
+
+
+
+
+
+
+
+
+// 73.	Calculate the simple interest.
+
+// let principle = 10000
+// let rate = 5
+// let time = 2
+
+
+// console.log((principle * rate * time) / 100)
+
+
+
+
+
+
+
+
+// 75.	Convert kilometers into meters.
+
+// let km = 10
+// console.log("Meter :", km * 1000)
+
+
+// let m = 1000
+// console.log("Km :", m / 1000)
+
+
+
+
+
+
+
+
+
+
+// 76.	Calculate total marks and percentage of 5 subjects.
+
+// let maths = 90
+// let english = 70
+// let hindi = 85
+// let urdu = 75
+// let science = 79
+
+// let totalMarks = maths + english + hindi + urdu + science
+
+// console.log("Percentage: ", Math.floor((totalMarks * 100) / 500) )
+
+
+
+
+
+
+
+
+
+
+// 78.	Create a username generator using first name and birth year.
+
+// let name = "khizra"
+// let age = 21
+
+// console.log(name + age)
+
+
+
+
+
+
+
+
+// 79.	Check whether a string starts with a specific letter.
+
+// let str = "string"
+
+// console.log(str.startsWith("s"))
+
+
+
+
+
+
+
+
+// 80.	Count the total characters in a sentence excluding spaces.
+
+// let str = "This is a    string"
+
+// let count = 0
+// for(let i = 0; i < str.length; i++){
+//   if(str[i] !== " "){
+//     count++
+//   }
+// }
+// console.log(count)
+
+
+
+
+
+
+
+
+
+// @5. Logical Thinking Questions----
+
+
+
+
+
+
+// 81.	Take two numbers and print which one is greater.
+
+// console.log(Math.max(10, 20))
+
+
+
+
+
+
+
+// 82.	Check whether a number lies between 10 and 50.
+
+// let num = 8
+
+// console.log(num > 10 && num < 50 ? "Lies" : "not lies")
+
+
+
+
+
+
+
+
+// 83.	Check whether a password length is greater than 8.
+
+// let password = "test1234"
+// console.log(password.length >= 8  ? "Valid" : "Not valid")
+
+
+
+
+
+
+
+// 84.	Check if a person can drive:
+// •	age > 18
+// •	has license = true
+
+// let age = 18
+// let license = true
+
+// console.log(age >= 18 && license == true ? "Can drive" : "Cannot drive")
+
+
+
+
+
+
+
+
+
+
+
+// 87.	Find whether a number is a multiple of 10.
+
+// let num = 40
+
+// console.log(num % 10 === 0)
+
+
+
+
+
+
+
+
+
+// 89.	Check whether a product is in stock.
+
+
+// let obj = [
+//   { name: "p1", stock: 4 },
+//   { name: "p2", stock: 4 },
+//   { name: "p3", stock: 4 }
+// ];
+
+
+// console.log(obj[2].stock > 0 ? "Stock he" : "Nhi he")
+
+
+
+
+
+
+
+
+
+// 90.	Calculate final bill after GST.
+
+// let amount = 1000
+// let gst = 18
+// let payableAmount = amount - (amount * gst) / 100
+
+// console.log(payableAmount)
+
+
+
+// @6.Challenge Questions for Beginners
+
+
+
+// 91.	Generate a random OTP of 4 digits.
+
+
+// console.log(Math.floor(1000 + Math.random() * 9999))
+
+
+
+
+// 92.	Reverse a 3-letter string manually.
+
+
+// let str = "This is a string"
+
+// let reverse = str.split(' ').reverse().join(' ')
+// console.log(reverse)
+
+
+
+/*        SHEET = 1 completed
+===================================*/
+
+
+// @SHEET - 2
+
+// 📑JavaScript Beginner Practice Questions (Phase -2 ) Sheet  - 1
+
+
+
+// Write a function to calculate the square of a number.
+
+// function square(num) {
+//   console.log(num * num)
+// }
+
+// square(5)
+
+
+
+
+
+// Create a function that checks whether a number is even or odd.
+
+// function evenOdd(num) {
+//   console.log(num % 2 == 0)
+// }
+
+// evenOdd(10)
+
+
+
+
+
+// Write a function that returns the greater of two numbers.
+
+
+// function greater(num1, num2) {
+//   console.log(Math.max(num1, num2))
+// }
+
+// greater(10, 15)
+
+
+
+
+
+// Create a function to calculate area of rectangle.
+
+// function areaRectangle(length, bredth) {
+//   console.log(length * bredth)
+// }
+
+// areaRectangle(10, 15)
+
+
+
+
+// Write a function that returns "Adult" if age ≥ 18 else "Minor".
+
+// function checkIt(age) {
+//   if(age > 18){
+//     return "Adult"
+//   } else {
+//     return "Minor"
+//   }
+// }
+
+// console.log(checkIt(19))
+
+
+
+
+
+// Create a function to reverse a string.
+
+// function reversString(str) {
+//   let reverse = str.split("").reverse().join('')
+//   console.log(reverse)
+// }
+
+// reversString("string")
+
+
+
+// @Intermediate Level--------------
+
+// Write a function expression for multiplication.
+
+// const mul = function (a, b){
+//   console.log(a * b)
+// }
+
+// mul(10, 2)
+
+
+
+
+// Create a function that accepts unlimited numbers and returns their sum using rest operator.
+
+// function multiply(...a) {
+//   let sum = a.reduce((acc, curr)=> acc + curr)
+//   return sum
+// }
+
+// console.log(multiply(10, 30))
+
+
+
+
+// Write a function that counts vowels in a string.
+
+// let vowels = "aeiou"
+
+// function countVowels(str) {
+//   let count = 0
+//   for(let chr of str){
+//     if(vowels.includes(chr)){
+//     count++
+//   }
+//   }
+//     console.log(count)
+// }
+
+// countVowels("javascript")
+
+
+
+
+
+
+
+
+
+
+
+// Create a function that checks if a string is palindrome.
+
+// let str = "mam"
+
+// function checkPlaindrome(str) {
+//   let reverse = str.split("").reverse().join('')
+//   if(str === reverse){
+//     console.log("Plandomome :", str)
+//   } else {
+//     console.log("Not a plindrome :", str)
+//   }
+// }
+
+// checkPlaindrome(str)
+
+
+
+
+
+
+// Write a callback function example using setTimeout.
+
+// function run() {
+//   console.log("Running function 1")
+// }
+
+// setTimeout(()=>{
+//   run()
+// }, 1000)
+
+
+// setTimeout(run, 1000)
+
+
+
+
+
+
+
+// Create a higher-order function that executes another function twice.
+
+// function greet() {
+//   console.log("Good morning")
+// }
+
+
+// function executesTwice(callback) {
+//   callback()
+//   callback()
+// }
+
+// executesTwice(greet)
+
+
+
+
+
+
+
+// Write a function that returns another function.
+
+// function greet() {
+//   return function inside() {
+//     console.log("From inside")
+//   }
+// }
+
+// const rest = greet()
+// rest()
+
+
+
+
+
+// Part 2 — Advanced Functions (21–35)
+
+// Create an IIFE that prints "Executed".
+
+// (function () {
+//   console.log("Executes")
+// }())
+
+
+
+// @Arrays basis---------------
+
+// Print first and last element of array.
+// let arr = ["apple", "mango", "banana", "peech"]
+
+// console.log(arr[0])
+// console.log(arr[arr.length-1])
+// console.log(arr.length)
+// arr.reverse()
+// console.log(arr)
+
+
+
+// Sort numbers ascending.
+// let arr = [4, 6, 8, 9, 3,1 , 7]
+
+// let asc = arr.sort((a, b)=>{
+//   return a - b
+// })
+// console.log(asc)
+
+// let dsc = arr.sort((a, b)=>{
+//   return b - a
+// })
+// console.log(dsc)
+
+
+
+
+
+
+// @Intermediate
+
+// let arr = [1, 2, 3, 6, 8, 9]
+
+// arr.splice(0, 2)
+// console.log(arr)
+// arr.splice(0, 0, 1, 2, 3)
+// console.log(arr)
+
+
+// console.log(arr.indexOf(6))
+
+
+
+
+// Merge two arrays using spread operator.
+// let arr = [1, 2, 3]
+// let arr2 = [5, 4, 6]
+
+// console.log(arr, ...arr2)
+
+
+
+
+// Find maximum value using Math.max.
+
+// let arr = [1, 2, 3, 4, 5]
+// let max = Math.max(...arr)
+// console.log(max)
+
+
+
+
+
+
+// Swap two variables using destructuring.
+
+// let a = 10;
+// let b = 20;
+
+// [a, b] = [b, a];
+
+// console.log(a); // 20
+// console.log(b); // 10
+
+
+
+
+
+
+// Part 4 — Array Iteration Methods (56–75)
+
+
+// Use forEach to print all numbers doubled.
+// let arr = [1, 2, 3, 4, 5]
+// arr.forEach((ele)=>{
+//   console.log(ele * 2)
+// })
+
+
+
+
+
+// Use map to square all numbers.
+// let arr = [1, 2, 3, 4, 5]
+
+// let square = arr.map((a)=>{
+//   return a * a
+// })
+// console.log(square)
+
+
+
+
+
+// Use filter to get even numbers.
+// let arr = [1, 2, 3, 4, 5, 6]
+// let even = arr.filter((a)=>{
+//   return a % 2 == 0
+// })
+// console.log(even)
+
+
+
+// Use reduce to calculate sum.
+// let arr = [1, 2, 3, 4,5]
+// let sum = arr.reduce((acc, curr)=>{
+//   return acc + curr
+// })
+// console.log(sum)
+
+
+
+
+
+
+// Use reduce to find maximum number.
+// let arr = [1, 2, 3, 4, 5]
+// let max = arr.reduce((acc, curr)=>{
+//   if(acc < curr){
+//     acc = curr
+//   }
+//   return acc
+// })
+// console.log(max)
+
+
+
+
+
+
+// Use find to get first even number.
+// let arr = [1, 2, 3, 4, 5, 6]
+// let even = arr.find((a)=>{
+//   return a % 2 == 0
+// })
+
+// console.log(even)
+
+
+
+
+
+
+
+// Use findIndex to locate number > 50.
+// let arr = [10, 25, 40, 60, 75, 90];
+
+// let findI = arr.findIndex((a)=>{
+//   return a > 50
+// })
+
+// console.log(findI)
+
+
+
+
+
+
+
+// Use some to check if any number is negative.
+
+// let arr = [10, 25, 40, 60, -75, 90];
+
+// let negative = arr.some((a)=>{
+//   return a < 0
+// })
+// console.log(negative)
+
+
+
+
+// Use every to check if all numbers are positive.
+// let arr = [10, 25, 40, 60, -75, 90];
+
+// let positive = arr.every((a)=>{
+//   return a > 0
+// })
+// console.log(positive)
+
+
+
+
+
+// Create array of names and convert all to uppercase.
+// let arr = ["Apple", "Mango", "Peech"]
+
+// let upper = arr.map((ele)=>{
+//   return ele.toUpperCase()
+// })
+
+// console.log(upper)
+
+
+
+
+
+// Filter all students with marks > 80.
+// let students = [
+//   { name: "Saood", marks: 85 },
+//   { name: "Ali", marks: 65 },
+//   { name: "Ahmed", marks: 92 },
+//   { name: "Hamza", marks: 75 },
+//   { name: "Omar", marks: 88 }
+// ];
+
+// let select = students.filter((student)=>{
+//   return student.marks > 80
+// })
+// console.log(select)
+
+
+
+
+
+
+
+// Calculate average using reduce.
+// let arr = [1, 2, 3, 4, 5]
+// let sum = arr.reduce((acc, curr)=>{
+//   return acc + curr
+// }, 0)
+// console.log(sum  / arr.length)
+
+
+
+
+
+// Remove duplicates using Set.
+// let arr = [1, 2, 3, 4, 2, 3,4 , 2, 3]
+
+// let unique = new Set(arr)
+// console.log(unique)
+
+
+
+
+
+
+
+// Sort array of objects by age.
+
+// let users = [
+//   { name: "Saood", age: 24 },
+//   { name: "Ali", age: 19 },
+//   { name: "Ahmed", age: 28 },
+//   { name: "Omar", age: 21 }
+// ];
+
+// let sort = users.sort((a, b)=>{
+//   return a.age - b.age
+// })
+// console.log(sort)
+
+
+
+
+
+// Find total price of shopping cart.
+
+// let cart = [
+//   { name: "Laptop", price: 50000, quantity: 1 },
+//   { name: "Mouse", price: 500, quantity: 2 },
+//   { name: "Keyboard", price: 1500, quantity: 1 },
+//   { name: "Headphones", price: 2000, quantity: 2 }
+// ];
+
+// let total = cart.map((item)=>{
+//   return item.price * item.quantity
+// })
+
+// console.log(total)
+
+
+
+
+
+
+
+
+
+
+// Chain filter and map.
+
+// let arr = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+// let select = arr.filter((a)=>{
+//   return a > 5
+// }).map((ele)=>{
+//   return ele * 2
+// })
+// console.log(select)
+
+
+
+
+// Count occurrences of numbers in array.
+// let arr = [1, 2, 3, 4, 5, 6, 2, 5, 2]
+
+// let frequency = {}
+
+// arr.forEach((num)=>{
+//   if(frequency[num]){
+//     frequency[num]++
+//   } else {
+//     frequency[num] = 1
+//   }
+// })
+// console.log(frequency)
+
+
+
+
+// --------------------------------
+
+// Part 5 — Objects Basics (76–90)
