@@ -9,7 +9,7 @@ Write a function that converts Celsius to Fahrenheit.
 99.	Simulate a traffic light system using switch.
 
 
-SHEET - 2
+###-----------SHEET - 2---------####
 
 Part 2 — Advanced Functions (21–35)
 
@@ -33,6 +33,44 @@ Create custom forEach.
 
 Flatten nested arrays using flat.
 Group users by age.
+// Find missing number in array.
+
+
+
+
+
+------------------------------
+# Ultra Advanced Practice
+
+1. Build custom `Array.prototype.map`.
+2. Build custom `Array.prototype.filter`.
+3. Build custom `Array.prototype.reduce`.
+4. Implement deep clone function.
+5. Create student management system.
+6. Create library management system.
+7. Create expense tracker logic.
+8. Build inventory management system.
+9. Create function composition utility.
+10. Build calculator using objects and methods.
+
+
+
+
+
+
+===============================
+TASK
+
+Build a mini TODO app using arrays + objects.
+Build a shopping cart system with:
+
+
+
+
+
+
+
+
 
 
 
@@ -46,3 +84,5 @@ Group users by age.
 SOLVED ONE NEED PRECTICE
 
 Count occurrences of numbers in array.
+
+

@@ -1140,3 +1140,208 @@
 // --------------------------------
 
 // Part 5 — Objects Basics (76–90)
+
+// Create object for a student.
+
+// let student = {
+//   name: "khizra", 
+//   age: 21, 
+//   add : "lal masjid"
+// }
+
+// console.log(student.age)
+// console.log(student["name"])
+// student.status = "Single" //add new property
+// console.log(student.status)
+
+// student.age = 22 //update property
+// console.log(student.age)
+
+// delete student.age  //delete property
+// console.log(student)
+
+
+
+
+// Merge two objects.
+
+// let student = {
+//   name: "khizra", 
+//   age: 21, 
+//   add : "lal masjid"
+// }
+
+// let student2 = {
+//   name: "youman", 
+//   age: 25, 
+//   add : "lal masjid"
+// }
+
+// let merge = {
+//   ...student, 
+//   ...student2
+// }
+// console.log(merge) 
+
+
+
+
+
+
+// Part 6 — Advanced Objects + Real Logic (91–100)
+
+// Use Object.keys() on object.
+
+// let student = {
+//   name: "khizra", 
+//   age: 21, 
+//   add : "lal masjid"
+// }
+
+// console.log(Object.keys(student))
+// console.log(Object.values(student))
+// console.log(Object.entries(student))
+
+
+
+
+// Loop through object using for...in.
+
+// let student = {
+//   name: "khizra", 
+//   age: 21, 
+//   add : "lal masjid"
+// }
+
+// for(let prop in student){
+//   console.log(prop)
+// }
+
+
+
+
+
+// Freeze an object and test modification.
+
+// let student = {
+//   name: "khizra", 
+//   age: 21, 
+//   add : "lal masjid"
+// }
+
+// Object.freeze(student)
+
+// console.log(student)
+// student.age = 28
+// console.log(student)
+
+
+
+
+
+
+
+// Seal an object and test modification.
+
+// let student = {
+//   name: "khizra", 
+//   age: 21, 
+//   add : "lal masjid"
+// }
+
+// Object.seal(student)
+
+// console.log(student)
+// student.age = 28
+// console.log(student)
+
+
+
+
+
+
+// Create array of objects for users. Find user with highest age.
+
+// let users = [
+//   {name: "khizra", age: 21, status: "single"}, 
+//   {name: "youman", age: 27, status: "single"}, 
+//   {name: "amaan", age: 24, status: "married"}, 
+//   {name: "omar", age: 24, status: "single"}
+// ]
+
+// let highest = users.reduce((user, max)=>{
+//   return user.age > max.age ? user: max
+// })
+
+// console.log(highest)
+
+
+
+
+
+
+
+// Scenario-Based Questions
+
+// You have an array of users. Return only active users.
+
+// let users = [
+//   { name: "Khizra", age: 21, status: "active" },
+//   { name: "Youman", age: 27, status: "inactive" },
+//   { name: "Amaan", age: 24, status: "active" },
+//   { name: "Omar", age: 24, status: "inactive" }
+// ];
+
+// let activeUsers = users.filter((user)=>{
+//   return user.status == "active"
+// })
+// console.log(activeUsers)
+
+
+
+
+
+// Calculate total revenue from orders array.
+
+// let orders = [
+//   { id: 1, product: "Laptop", price: 50000 },
+//   { id: 2, product: "Mobile", price: 20000 },
+//   { id: 3, product: "Keyboard", price: 2000 },
+//   { id: 4, product: "Mouse", price: 1000 }
+// ];
+
+// let revenue = orders.reduce((total, order)=>{
+//   return total =  total + order.price
+// }, 0)
+
+// console.log(revenue)
+
+
+
+
+
+// Find second largest number in array.
+
+// let arr = [1, 2, 3, 4, 5, 6, 7, 8]
+
+// let max = -Infinity
+// let secondMax = -Infinity
+
+// for(let i = 0;i< arr.length; i++){
+//   if(arr[i] > max){
+//     secondMax = max
+//     max = arr[i]
+//   } else if(arr[i] > secondMax && arr[i] !== max){
+//     secondMax = arr[i]
+//   } 
+// }
+
+// console.log(max)
+// console.log(secondMax)
+
+
+
+
+
+
+// Logic Building Questions sheet - 2
