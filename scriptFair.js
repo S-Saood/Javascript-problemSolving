@@ -1345,3 +1345,212 @@
 
 
 // Logic Building Questions sheet - 2
+
+// Rotate array by k positions.
+
+// let arr = [1, 2, 3, 4, 5, 6]
+
+// let k = 2
+
+// for(let i = 0; i < k; i++){
+//   let rotate = arr[0]
+//   for(let j = 0; j < arr.length-1; j++){
+//     arr[j] = arr[j + 1]
+//   }
+//   arr[arr.length -1] = rotate
+// }
+// console.log(arr)
+
+
+
+
+
+// Find longest word in sentence.
+
+// let str = "I am learning JavaScript programming language";
+
+// let words = str.split(" ")
+
+// let longest = words[0]
+
+// for(let i = 0; i < words.length; i++){
+//   if(words[i].length > longest.length){
+//     longest = words[i]
+//   }
+// }
+// console.log("Longest:", longest)
+
+
+
+
+
+
+// Check if two strings are anagrams.
+// let str1 = "listen";
+// let str2 = "silent";
+
+// let sort1 = str1.toLowerCase().split("").sort().join("")
+// let sort2 = str2.toLowerCase().split("").sort().join("")
+
+// if(sort1 === sort2){
+//   console.log("Both str are anagra")
+// } else {
+//   console.log("Nota  anagram")
+// }
+
+
+
+
+
+
+// Capitalize first letter of every word.
+
+// let str = "i am learning javascript";
+
+// let words = str.split(" ")
+
+// for(let i = 0; i < words.length; i++){
+//   let first = words[i].charAt(0).toUpperCase()
+//   let rest = words[i].slice(1)
+//   words[i] = first + rest
+// }
+
+// console.log(words.join(" "))
+
+
+
+
+
+// Remove falsy values from array.
+
+
+// let arr = [1, 0, "hello", false, "", 25, null, undefined, NaN];
+
+// let newArr = []
+
+// for(let i = 0; i < arr.length; i++){
+//   if(arr[i]){
+//     newArr.push(arr[i])
+//   }
+// }
+// console.log(newArr)
+
+
+
+
+
+// Convert array into object.
+
+// let arr = ["apple", "banana", "mango"];
+
+// let obj = {}
+// for(let i = 0; i < arr.length; i++){
+//   obj[i] = arr[i]
+// }
+
+// console.log(obj)
+
+
+
+
+
+
+// Convert object into array.
+
+// let obj = {
+//   name: "Saood",
+//   age: 22,
+//   city: "Noida"
+// };
+// let arr = []
+
+// for(let key in obj){
+//   arr.push(obj[key])
+// }
+// console.log(arr)
+
+
+
+
+
+// Find duplicate elements.
+
+// let arr = [1, 2, 3, 2, 4, 5, 1, 6, 3];
+
+// let newArr = []
+// for(let i = 0; i < arr.length; i++){
+//   if(!newArr.includes(arr[i])){
+//     newArr.push(arr[i])
+//   }
+// }
+// console.log(newArr)
+
+
+
+
+
+// Merge two sorted arrays.
+// let arr1 = [1, 3, 5, 7];
+// let arr2 = [2, 4, 6, 8];
+// console.log([...arr1, ...arr2])
+
+
+// let temp = [arr1, ...arr2]
+// console.log(temp)
+
+
+
+
+
+
+// Create authentication validation functions.
+
+// function validate(email, password) {
+//   if(email.toLowerCase() === "khizra@gmail.com" && password.toLowerCase() === "test123"){
+//     return "Authenticated"
+//   } else {
+//     return "Not authenticated"
+//   }
+// }
+// console.log(
+// validate("khizra@gmail.com", "test123"))
+
+
+
+
+
+
+// Create OTP generator.
+
+// let otp = Math.floor(1000 + Math.random() * 9999)
+// console.log(otp)
+
+
+
+
+
+// Create password strength checker.
+
+// function passwordChecker(password) {
+//   if(password.length < 6){
+//     return "Weak"
+//   }
+
+//   let hasUppercase = /[A-Z]/.test(password)
+//   let hasLowercase = /[a-z]/.test(password);
+//   let hasNumber = /[0-9]/.test(password);
+//   let hasSpecial = /[^A-Za-z0-9]/.test(password);
+
+//   if(password.length >= 8 && hasUppercase && hasLowercase && hasNumber && hasSpecial){
+//     return "Strong"
+//   } else {
+//     return "weak"
+//   }
+// }
+// console.log(
+// passwordChecker("khizra@123A"))
+
+
+
+
+// Advanced Functional Programming
