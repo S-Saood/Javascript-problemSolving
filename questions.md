@@ -53,11 +53,6 @@ Find frequency of characters in string.
 9. Create function composition utility.
 10. Build calculator using objects and methods.
 
-
-
-
-
-
 ===============================
 TASK
 
@@ -65,18 +60,25 @@ Build a mini TODO app using arrays + objects.
 Build a shopping cart system with:
 
 
+------------------------------------
 
+# Advanced Functional Programming
 
+1. Implement compose function.
+2. Implement pipe function.
+3. Create custom event emitter.
+4. Build promise-like function logic.
+5. Create retry mechanism function.
 
+---
 
+# Final Challenge Questions
 
-
-
-
-
-
-
-
+1. Build complete Notes App logic.
+2. Build Student Dashboard logic.
+3. Build Quiz App data handling.
+4. Build E-commerce Cart System.
+5. Build Mini Netflix Watchlist System.
 
 
 
@@ -86,3 +88,28 @@ SOLVED ONE NEED PRECTICE
 Count occurrences of numbers in array.
 
 
+-----------------------------------
+# Advanced Functional Programming
+
+1. Implement compose function.
+2. Implement pipe function.
+3. Create custom event emitter.
+4. Build promise-like function logic.
+5. Create retry mechanism function.
+
+---
+
+# Final Challenge Questions
+
+1. Build complete Notes App logic.
+2. Build Student Dashboard logic.
+3. Build Quiz App data handling.
+4. Build E-commerce Cart System.
+5. Build Mini Netflix Watchlist System
+
+===================================
+
+
+
+
+JavaScript Beginner Practice Questions (Phase -2 ) Sheet - 2================

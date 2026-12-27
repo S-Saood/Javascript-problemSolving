@@ -1554,3 +1554,274 @@
 
 
 // Advanced Functional Programming
+
+
+
+
+// ===============================
+// // JavaScript Beginner Practice Questions (Phase -2 ) Sheet - 2
+// ===============================
+
+
+// Swap the second and second-last element using indexing.
+
+// let arr = [1, 2, 3, 4, 5, 6, 7, 8]
+
+// let temp = arr[1]
+// arr[1] = arr[arr.length-2]
+// arr[arr.length-2] = temp
+
+// console.log(arr)
+
+
+
+
+
+
+// 3. Multi-Dimensional Arrays
+
+// Create a 2D array and print all first elements of inner arrays.
+
+// let arr = [
+//   [1, 2, 3], 
+//   [4, 5, 6], 
+//   [7, 8, 9]
+// ]
+
+
+// for(let i = 0; i < arr.length; i++){
+//   console.log(arr[i][0])
+// }
+
+
+// let sum = 0
+// for(let i = 0; i < arr.length; i++){
+//   sum = sum + arr[i][i]
+// }
+// console.log(sum)
+
+
+
+
+// Create a function that checks whether array length is even or odd.
+
+// let arr = [1, 2, 3, 4, 5, 6, 7]
+
+// function checkLength(arr) {
+//   if(arr.length % 2 == 0){
+//     console.log("Length is even")
+//   } else {
+//     console.log("Length is odd")
+//   }
+// }
+
+// checkLength(arr)
+
+
+
+
+
+// Add 3 new elements at the end of array.
+// let arr = [1, 2, 3]
+// arr.push(4, 5, 6)
+// console.log(arr)
+
+
+
+
+
+
+
+// Add elements dynamically inside loop from another array.
+
+// let arr1 = [10, 20, 30, 40, 50];
+
+// let arr2 = [];
+
+// for(let i = 0; i < arr1.length; i++){
+//   arr2.push(arr1[i])
+// }
+// console.log(arr2)
+
+
+
+
+
+
+
+// Keep removing elements until array becomes empty.
+
+// let arr = [1, 2, 3, 4, 5, 6, 7]
+
+// while(arr.length > 0){
+//   console.log(arr.pop())
+// }
+// console.log(arr)
+
+
+
+
+
+
+
+
+
+
+
+// Insert multiple elements at beginning without replacing existing ones.
+
+// let arr = ["khizra", "fatima", "ameena"]
+
+// arr.unshift("youman", "tuba", "sundus")
+// console.log(arr)
+
+
+
+
+
+
+// Remove first element repeatedly until only 2 elements remain.
+
+// let arr = ["khizra", "fatima", "ameena" ,"tuba", "sundus", "hania"]
+
+// while (arr.length > 2) {
+//   console.log(arr.shift())
+// }
+// console.log(arr)
+
+
+
+
+
+
+// Remove 2 elements from middle of array. usin splice
+
+// let arr = ["khizra", "fatima", "ameena" ,"tuba", "sundus", "hania"]
+
+// arr.splice(2, 2)
+// console.log(arr)
+
+
+
+
+
+// Replace 3 middle elements with 5 new values.
+
+// let arr = ["khizra", "fatima", "ameena" ,"tuba", "sundus", "hania"]
+
+// arr.splice(1, 3, "A", "B", "C", "D", "E", "F")
+// console.log(arr)
+
+
+
+
+// Reverse an array using method.
+
+// let arr = [1, 2, 3, 4]
+// arr.reverse()
+// console.log(arr)
+
+
+
+
+// Sort numbers in ascending order.
+
+// let arr = [3, 5, 2, 1, 6]
+// arr.sort((a, b)=>{
+//   return a - b
+// })
+// console.log(arr)
+
+
+
+
+// Sort array so even numbers come first and odd later.
+
+// let arr = [3, 5, 2, 1, 6, 8, 7]
+
+// let even = arr.filter((a)=>{
+//   return a % 2 == 0
+// })
+
+// let odd = arr.filter((a)=>{
+//   return a % 2 !== 0
+// })
+
+// let newArr = [...even, ...odd]
+// console.log(newArr)
+
+
+
+
+
+
+// Create a copy excluding first and last element. slice()
+
+// let arr = [3, 5, 2, 1, 6, 8, 7]
+
+// let newArr = arr.slice(1, arr.length-1)
+// console.log(newArr)
+
+
+
+
+// Merge two arrays. using concat
+
+// let arr1 = [1, 2, 3]
+// let arr2 = [4, 5, 6]
+
+// console.log(arr1 + "," + arr2)
+
+
+
+
+
+
+// Check whether "apple" exists in array.
+// let arr = ["apple", "mango", "banana"]
+// console.log(arr.includes("apple"))
+
+
+
+
+
+
+// Find index of "Rahul" in array.
+// let arr = ["Rahul", "ramamn", "farman"]
+
+// console.log(arr.indexOf("ramamn"))
+
+
+
+
+
+// Convert array into comma separated string.
+
+// let arr = ["a", "b", "c", "d"]
+// console.log(arr.join(','))
+
+
+
+
+
+
+
+
+// Print elements at only even indexes.
+
+// let arr = [10, 20, 30, 40, 50, 60, 70];
+
+// for(let i = 0; i < arr.length; i++){
+//   if(i % 2 == 0){
+//     console.log(arr[i])
+//   }
+// }
+
+
+
+
+
+
+
+
+// 19. Reference Behaviour of Array
