@@ -2202,15 +2202,16 @@
 
 
 // Check if all students passed.
-// let students = [
-//   { name: "A", marks: 80 },
-//   { name: "B", marks: 45 },
-//   { name: "C", marks: 60 },
-// ];
+let students = [
+  { name: "A", marks: 80 },
+  { name: "B", marks: 45 },
+  { name: "C", marks: 60 },
+  { name: "D", marks: 10 },
+];
 
 
-// let checkPassed = students.every((item)=>{
-//   return item.marks > 40
-// })
+let checkPassed = students.every((item)=>{
+  return item.marks > 40
+})
 
-// console.log(checkPassed)
+console.log(checkPassed)
