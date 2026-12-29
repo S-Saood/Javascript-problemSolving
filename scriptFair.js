@@ -1558,6 +1558,31 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 // ===============================
 // // JavaScript Beginner Practice Questions (Phase -2 ) Sheet - 2
 // ===============================
@@ -1825,3 +1850,367 @@
 
 
 // 19. Reference Behaviour of Array
+
+// Assign one array to another variable and modify second one.
+
+// let arr1 = [1, 2, 3, 4, 5]
+// let arr2 = arr1
+
+// console.log(arr1)
+// console.log(arr2)
+
+// arr2[0] = "hello"
+
+// console.log(arr1)
+// console.log(arr2)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// =======================JavaScript Beginner Practice Questions (Phase -2 ) Sheet - 3======
+
+
+// 1. forEach()
+
+// let prices = [100, 250, 399, 499];
+// let mark = "₹"
+
+// prices.forEach((item)=>{
+//   console.log(`${mark} ${item}`)
+// })
+
+
+
+// You are given an array of students.
+
+
+// let students = [
+//   { name: "Anubhav", marks: 85 },
+//   { name: "Rahul", marks: 42 },
+//   { name: "Aman", marks: 90 },
+// ];
+
+
+// students.forEach((student)=>{
+//   if(student.marks > 50){
+//     console.log("passs :", student)
+//   } else {
+//     console.log("fail :", student)
+//   }
+// })
+
+
+
+
+
+
+
+
+
+// Convert all names into uppercase. MAP
+
+// let names = ["anubhav", "rahul", "aman"];
+
+// names.map((name)=>{
+//   console.log(name.toUpperCase())
+// })
+
+
+
+
+
+
+
+
+
+// Create a new array where:
+
+// - Every product has a new property `discountPrice`
+// - Discount is 10%
+
+
+// let products = [
+//   { name: "Laptop", price: 50000 },
+//   { name: "Phone", price: 20000 },
+// ];
+
+
+// let updateProduct = products.map((product)=>{
+//   let discountPrice = product.price - (product.price  * 10 / 100)
+
+//   return {
+//     ...product, 
+//     discountPrice: discountPrice
+//   }
+// })
+
+// console.log(updateProduct)
+
+
+
+
+
+
+
+
+
+
+
+// Filter all even numbers.
+
+// let nums = [1,2,3,4,5,6,7,8];
+
+// let even = nums.filter((item)=>{
+//   return item % 2 == 0
+// })
+
+// console.log(even)
+
+
+
+
+
+
+
+
+
+
+
+
+
+// Return only active users.
+
+// let users = [
+//   { name: "Anubhav", active: true },
+//   { name: "Rahul", active: false },
+//   { name: "Aman", active: true },
+// ];
+
+// let activeOne = users.filter((item)=>{
+//   return item.active
+// })
+
+// console.log(activeOne)
+
+
+
+
+
+
+
+
+
+
+// Find total sum of array.
+// let nums = [10,20,30,40];
+
+// let total = nums.reduce((acc, curr)=>{
+//   return acc + curr
+// })
+
+// console.log(total)
+
+
+
+
+
+
+
+// Count frequency of elements.
+// let fruits = ["apple", "banana", "apple", "orange", "banana", "apple"];
+
+// let obj = {}
+
+// for(let i = 0; i < fruits.length; i++){
+//   let fruit = fruits[i]
+  
+//   if(obj[fruit]){
+//     obj[fruit]++
+//   } else {
+//     obj[fruit] = 1
+//   }
+// }
+// console.log(obj)
+
+
+
+
+
+
+
+
+
+
+
+
+
+// Find first number greater than 50.
+
+// let nums = [20, 35, 60, 80];
+
+// let greater = nums.find((item)=>{
+//   return item > 50
+// })
+// console.log(greater)
+
+
+
+
+
+
+
+// Find a user with username "admin".
+
+// let users = [
+//   { username: "rahul" },
+//   { username: "admin" },
+//   { username: "aman" }
+// ];
+
+
+// let user = users.filter((item)=>{
+//   return item.username == "admin"
+// })
+
+// console.log(user)
+
+
+
+
+
+
+
+
+
+
+// Find index of number 90.
+// let nums = [10, 40, 90, 50];
+
+// console.log(nums.indexOf(90))
+
+
+
+
+
+
+// Find index of first failed student.
+
+// let students = [
+//   { name: "A", marks: 90 },
+//   { name: "B", marks: 30 },
+//   { name: "C", marks: 70 },
+// ];
+
+// let failedOne = students.findIndex((student)=>{
+//   return student.marks < 40
+// })
+
+// console.log(failedOne)
+
+
+
+
+
+
+
+
+// Check if any number is negative.
+// let nums = [10, 20, -5, 40];
+
+// let checkNegative = nums.some((item)=>{
+//   return item < 0
+// })
+
+// console.log(checkNegative)
+
+
+
+
+
+
+
+// Check if any product is out of stock.
+// let products = [
+//   { name: "Laptop", stock: 5 },
+//   { name: "Phone", stock: 0 },
+// ];
+
+
+// let checkStock = products.some((product)=>{
+//   return product.stock === 0
+// })
+// console.log(checkStock)
+
+
+
+
+
+
+
+
+
+
+// Check if all numbers are positive.
+// let nums = [10, 20, 30, 40];
+
+// let checkPositive = nums.every((item)=>{
+//   return item > 0
+// })
+// console.log(checkPositive)
+
+
+
+
+
+
+
+
+
+// Check if all students passed.
+// let students = [
+//   { name: "A", marks: 80 },
+//   { name: "B", marks: 45 },
+//   { name: "C", marks: 60 },
+// ];
+
+
+// let checkPassed = students.every((item)=>{
+//   return item.marks > 40
+// })
+
+// console.log(checkPassed)
