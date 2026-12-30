@@ -2202,16 +2202,349 @@
 
 
 // Check if all students passed.
-let students = [
-  { name: "A", marks: 80 },
-  { name: "B", marks: 45 },
-  { name: "C", marks: 60 },
-  { name: "D", marks: 10 },
-];
+// let students = [
+//   { name: "A", marks: 80 },
+//   { name: "B", marks: 45 },
+//   { name: "C", marks: 60 },
+//   { name: "D", marks: 10 },
+// ];
 
 
-let checkPassed = students.every((item)=>{
-  return item.marks > 40
-})
+// let checkPassed = students.every((item)=>{
+//   return item.marks > 40
+// })
 
-console.log(checkPassed)
+// console.log(checkPassed)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//=============== JavaScript Beginner Practice Questions (Phase -2 ) Sheet - 4=========
+
+// Create an object for a student with:
+
+// - name
+// - age
+// - course
+
+
+// let obj = {
+//   name: "Khizra", 
+//   age: 21, 
+//   course: "BCA"
+// }
+
+// console.log(Object.keys(obj)) //keys
+// console.log(Object.values(obj)) //values
+// console.log(Object.entries(obj)) //entries
+
+
+
+
+
+
+
+// 2. Access Properties
+
+// const car = {
+//   brand: "BMW",
+//   model: "M4",
+//   year: 2022
+// }
+
+// console.log(car.brand)
+// console.log(car.model)
+
+// console.log(car["brand"])
+// console.log(car["model"])
+
+
+
+
+
+// 3. Update Object Value
+// Change the age of a user from 20 to 25.
+
+// const user = {
+//   name: "Anubhav",
+//   age: 20
+// }
+
+// user.age = 25
+// console.log(user)
+
+
+
+
+
+
+
+
+// 4. Add New Property
+// Add a new property:
+
+// let user = {
+//   isAdmin : true
+// }
+
+// user.name = "khizra"
+// console.log(user)
+
+
+
+
+
+
+
+
+
+// // 5. Delete Property
+// Remove the password property from the object.
+
+// const account = {
+//   username: "john",
+//   password: "12345"
+// }
+
+// delete account.password
+// console.log(account)
+
+
+
+
+
+
+
+
+// Intermediate Level
+// Write a function that returns how many properties an object has.
+
+// let obj = {
+//   name: "khizra", 
+//   age: 21, 
+//   course: "BCA"
+// }
+
+
+// function objCount(obj) {
+//   let count = 0
+//   for(let key in obj){
+//     count++
+//     console.log(key)
+//   }
+//   return count
+// }
+
+// console.log(objCount(obj))
+
+
+
+
+
+
+
+
+
+
+// 7. Loop Through Object
+// Print all keys and values from this object.
+
+// const person = {
+//   name: "Rahul",
+//   age: 22,
+//   city: "Delhi"
+// }
+
+// for(let entries in person){
+//   console.log(entries, person[entries])
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+// 8. Check Property Exists
+// Check whether "email" exists inside an object or not.
+
+// const person = {
+//   name: "Rahul",
+//   age: 22,
+//   city: "Delhi"
+// }
+
+
+// console.log("email" in person)
+// console.log("name" in person)
+
+
+
+
+
+
+
+
+
+
+// Merge these two objects into one.
+// const obj1 = { a: 1, b: 2 }
+// const obj2 = { c: 3, d: 4 }
+
+// console.log({...obj1, ...obj2})
+
+
+
+
+
+
+
+
+
+
+// Convert this object into an array of key-value pairs.
+// const user = {
+//   name: "Aman",
+//   age: 21
+// }
+
+// const result = Object.entries(user)
+// console.log(result)
+
+
+
+
+
+
+
+
+
+
+// // Problem Solving Level
+// Find the student with highest marks.
+
+// const students = {
+//   Anubhav: 95,
+//   Rahul: 82,
+//   Aman: 90
+// }
+
+// let highest = 0
+// let topper = ""
+
+// function findHighest(students) {
+//   for (let key in students) {
+//     if (students[key] > highest) {
+//       highest = students[key]
+//       topper = key
+//     }
+//   }
+
+//   return {
+//     name: topper,
+//     marks: highest
+//   }
+// }
+
+// console.log(findHighest(students))
+
+
+
+
+
+// Find total salary.
+
+// const salaries = {
+//   john: 1000,
+//   alex: 2000,
+//   bob: 1500
+// }
+
+// let sum = 0
+// for(let value in salaries){
+//   sum += salaries[value]
+// }
+// console.log(sum)
+
+
+
+
+
+// 13. Nested Object Access
+// const user = {
+//   name: "Anubhav",
+//   address: {
+//     city: "Bhopal",
+//     pincode: 462001
+//   }
+// }
+
+// console.log(user.address.city)
+// console.log(user.address.pincode)
+
+
+
+
+
+
+
+
+
+
+// 14. Object Method Practice
+// Create an object with:
+
+// - name
+// - marks
+// - method called `getResult`
+
+
+// let obj = {
+//   name: "khizra", 
+//   marks : 80, 
+//   getResult: () =>{
+//     console.log("invoke function")
+//   }
+// }
+
+// if(obj.marks > 40){
+//   console.log("PASS")
+// } else {
+//   console.log("FAIL")
+// }
+
+
+
+
+
+
+
+
+
+// Count frequency of each character.
