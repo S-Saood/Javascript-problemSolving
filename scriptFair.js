@@ -2547,4 +2547,97 @@
 
 
 
+
+
+
 // Count frequency of each character.
+
+// let arr = "banana"
+
+// let freq = {}
+
+// for(let i = 0; i < arr.length; i++){
+//   let chr = arr[i]
+
+//   if(freq[chr]){
+//     freq[chr]++
+//   } else {
+//     freq[chr] = 1
+//   }
+// }
+// console.log(freq)
+
+
+
+
+
+
+
+
+
+
+
+
+
+// Group users by age.
+
+// const users = [
+//   { name: "A", age: 20 },
+//   { name: "B", age: 21 },
+//   { name: "C", age: 20 }
+// ]
+
+// let obj = {}
+
+// for(let prop of users){
+//   if(obj[prop.age]){
+//     obj[prop.age].push(prop)
+//   } else {
+//   obj[prop.age] = [prop]
+//   }
+// }
+// console.log(obj)
+
+
+
+
+
+
+
+
+
+
+
+
+// Remove duplicate objects from array based on id.
+// let arr = [
+//   {id:1,name:"A"},
+//   {id:2,name:"B"},
+//   {id:1,name:"A"}
+// ]
+
+// let arr2 = []
+
+// for(let obj of arr){
+//   if(!arr2.some(item => item.id === obj.id)){
+//     arr2.push(obj)
+//   }
+// }
+// console.log(arr2)
+
+
+
+
+
+
+
+
+
+/*==============================================
+ JavaScript Practice Task – Beginner Friendly
+===============================================
+*/
+
+
+
+

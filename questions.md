@@ -113,3 +113,48 @@ Count occurrences of numbers in array.
 
 
 JavaScript Beginner Practice Questions (Phase -2 ) Sheet - 2================
+
+
+
+
+<!-- sheet - 4 -->
+// Find the student with highest marks.
+
+// 15. Convert Array to Object
+// 15. Convert obejct to array
+
+Count frequency of each character.
+Group users by age.
+// Remove duplicate objects from array based on id.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- //-------JavaScript Practice Task – Beginner Friendly---------------->
+
+//  JavaScript Practice Task – Beginner Friendly
+
