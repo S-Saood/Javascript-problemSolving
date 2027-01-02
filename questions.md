@@ -158,3 +158,5 @@ Group users by age.
 
 //  JavaScript Practice Task – Beginner Friendly
 
+
+// Q15. Count how many times a character appears in a string.
